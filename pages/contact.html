@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact RefurbHub – We're Here to Help</title>
+  <meta name="description" content="Get in touch with the RefurbHub team for orders, warranty claims, or general questions." />
+  <link rel="icon" href="../assets/icons/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <div data-include="header"></div>
+
+  <main class="container">
+    <section>
+      <h1>Contact Us</h1>
+      <p>Questions about an order, a product, or warranty? Send us a note and we'll reply within one business day.</p>
+    </section>
+
+    <section>
+      <form class="form" onsubmit="event.preventDefault(); this.reset(); alert('Thanks! We will be in touch.');">
+        <div>
+          <label for="name">Name</label>
+          <input id="name" name="name" required />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div>
+          <label for="msg">Message</label>
+          <textarea id="msg" name="message" required></textarea>
+        </div>
+        <button class="btn btn-primary" style="background:linear-gradient(135deg,var(--hero-from),var(--hero-to));color:#0a0f1e">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+  <script src="../js/utilities.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+/* =========================================================
+   RefurbHub - Responsive Styles
+   Mobile-first breakpoints
+   ========================================================= */
+
+@media (max-width: 980px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .product-detail { grid-template-columns: 1fr; }
+  .feature-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .main-nav {
+    display: none;
+    position: absolute; top: 72px; left: 0; right: 0;
+    background: var(--bg-elev); border-bottom: 1px solid var(--border);
+    flex-direction: column; gap: 0; padding: 12px 0;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { padding: 12px 24px; border-bottom: 1px solid var(--border); }
+  .menu-toggle { display: grid; }
+  .header-inner { position: relative; }
+
+  .product-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .product-info { padding: 12px; }
+  .product-title { font-size: .9rem; }
+
+  .cart-item { grid-template-columns: 64px 1fr; gap: 10px; }
+  .cart-item .qty, .cart-item .remove { grid-column: 2; justify-self: start; }
+}
+
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .hero-banner { padding: 56px 18px; }
+  .container { padding: 0 16px; }
+}

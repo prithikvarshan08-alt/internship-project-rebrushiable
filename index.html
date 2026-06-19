@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RefurbHub – Premium Refurbished Devices, Up to 70% Off</title>
+  <meta name="description" content="Certified refurbished phones, laptops, tablets, audio, cameras and more. Like-new quality with a 6-month warranty and free shipping." />
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml" />
+  <link rel="canonical" href="./" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="RefurbHub – Premium Refurbished Devices" />
+  <meta property="og:description" content="Up to 70% off | Like-new quality | 6-month warranty" />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div data-include="header"></div>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-banner">
+        <h1>Premium Refurbished Devices</h1>
+        <p class="subtitle">Up to 70% off &nbsp;|&nbsp; Like-New quality &nbsp;|&nbsp; 6-month warranty &nbsp;|&nbsp; Certified Products</p>
+        <div class="hero-ctas">
+          <a href="#products" class="btn btn-primary">Shop Now</a>
+          <a href="pages/about.html" class="btn btn-outline">Why Refurbished?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="feature-grid" aria-label="Why RefurbHub">
+      <div class="feature-tile"><div class="ico">✓</div><h4>Certified Grade A</h4><p>Inspected on 50+ points.</p></div>
+      <div class="feature-tile"><div class="ico">⚙</div><h4>6-Month Warranty</h4><p>Every device covered.</p></div>
+      <div class="feature-tile"><div class="ico">🚚</div><h4>Free Shipping</h4><p>On orders over $200.</p></div>
+      <div class="feature-tile"><div class="ico">↺</div><h4>30-Day Returns</h4><p>Hassle-free guarantee.</p></div>
+    </section>
+
+    <!-- Categories -->
+    <section aria-label="Categories">
+      <h2 class="section-title">Shop by Category</h2>
+      <div class="category-pills" data-pills></div>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+      <div class="toolbar">
+        <h2 data-grid-title>All Products</h2>
+        <select class="select" data-sort aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="discount">Biggest Discount</option>
+        </select>
+      </div>
+      <div class="product-grid" data-grid></div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/utilities.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
